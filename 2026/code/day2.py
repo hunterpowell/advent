@@ -31,7 +31,8 @@ def day2pt2(data):
     '''
     noticed trick where max dist will always be r->r or o->o etc. 
     this is brute force but it works, we build the string by counting the occurrences
-    of each character and appending our result with that many instances
+    of each character and appending our result with that many instances of each 
+    furthest possible character
     '''
 
     freq = {}
